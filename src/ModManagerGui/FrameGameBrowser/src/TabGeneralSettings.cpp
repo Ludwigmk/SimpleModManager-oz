@@ -23,7 +23,7 @@ void TabGeneralSettings::rebuildLayout() {
 
   itemInstallLocationPreset = new brls::ListItem(
     "\uE255 Install location:",
-    "<mod-tree-structure> will be placed directly on the sd root",
+    "<mod-tree-structure> will be placed either in sd:/kaihen or the sd root",
     ""
   );
   itemInstallLocationPreset->setValue(this->getConfig().getCurrentPresetName() );
