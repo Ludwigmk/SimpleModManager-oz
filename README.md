@@ -4,7 +4,7 @@
 
 SimpleModManager is an homebrew app for the Nintendo Switch 2 "CFW" : kaiHEN.
 
-It allows you to manage your mods for Switch 1 games (and come the implementation in kaiHEN also Switch 2 games).
+It allows you to manage your mods for games on your Switch using kaiHEN's LayeredFS.
 
 <p align="center"><img src="./src/Applications/SimpleModManager/resources/romfs/images/icon_corner.png" width="25%"></p>
 
