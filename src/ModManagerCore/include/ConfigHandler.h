@@ -35,6 +35,7 @@ struct ConfigHolder{
   std::string baseFolder{"/mods"};
   int selectedPresetIndex{0};
   std::vector<PresetConfig> presetList{
+      {{"default"}, {"/kaihen"}},
       {{"root"}, {"/"}},
   };
   std::string lastSmmVersion{};
